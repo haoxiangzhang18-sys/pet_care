@@ -392,6 +392,31 @@ export default function Home() {
                   <strong>预约</strong>
                   <span>建议提前 1 天确认时段</span>
                 </div>
+                <div className="location-map" aria-label="门店地图定位">
+                  <div className="map-roads" aria-hidden="true">
+                    <span className="map-road map-road-main" />
+                    <span className="map-road map-road-cross" />
+                    <span className="map-road map-road-soft" />
+                  </div>
+                  <span className="map-pin" aria-hidden="true">
+                    <LineIcon>
+                      <path d="M12 21s7-5.1 7-11a7 7 0 0 0-14 0c0 5.9 7 11 7 11z" />
+                      <circle cx="12" cy="10" r="2.4" />
+                    </LineIcon>
+                  </span>
+                  <div className="map-label">
+                    <strong>暖爪宠物洗护</strong>
+                    <span>上海市静安区阳光路 88 号</span>
+                  </div>
+                  <a
+                    className="map-link"
+                    href="https://uri.amap.com/marker?name=%E6%9A%96%E7%88%AA%E5%AE%A0%E7%89%A9%E6%B4%97%E6%8A%A4&address=%E4%B8%8A%E6%B5%B7%E5%B8%82%E9%9D%99%E5%AE%89%E5%8C%BA%E9%98%B3%E5%85%89%E8%B7%AF88%E5%8F%B7"
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    查看路线
+                  </a>
+                </div>
               </aside>
             </div>
           </section>
